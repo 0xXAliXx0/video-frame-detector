@@ -1,0 +1,22 @@
+{
+  "name": "video-frame-detector",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node missing-frames.ts",
+    "build": "tsc",
+    "run": "node missing-frames.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node missing-frames.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
